@@ -8,8 +8,9 @@
 * v0.8.0 Added Homey Zone Cards
 ## Known Issues
 * There seems to be a memory leak if other LAN protocol based clients are on the network (like the offical LIFX apps). This still needs to be investigated. Until this is fixed you might need to restart the app now and then, should it get hung up.
-## Planned for a future releases
-* Power Consumption values for more than Original 1000
+## Planned for future releases
+* Predefined power consumption values for more than Original 1000
+## Ideas for a future releases
 * LIFX Tile: Per Tile Control
 * LIFX Tile: Custom Pixel Effects
 * LIFX Tile: Hardware effects control without requiring cloud access
