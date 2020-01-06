@@ -1,11 +1,11 @@
 # Homey LIFX LAN Driver App
 ## Project Status
-### Homey AppStore Live Version
-* v0.7.0 Initial Release
-### GitHub Version
-* v0.7.0 Initial Release
-### Currently in Internal Testing
-* v0.8.0 Added Homey Zone Cards
+<table>
+<tr><td align="right">Homey AppStore Live Version:</td><td>v0.7.0</td></tr>
+<tr><td align="right">GitHub Version:</td><td>v0.7.0</td></tr>
+<tr><td align="right">Currently in Internal Testing:</td><td>v0.8.1</td></tr>
+</table>
+
 ## Known Issues
 * There seems to be a memory leak if other LAN protocol based clients are on the network (like the offical LIFX apps). This still needs to be investigated. Until this is fixed you might need to restart the app now and then, should it get hung up.
 ## Planned for future releases
