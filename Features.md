@@ -3,7 +3,23 @@ The app does not make a difference between device types during pairing. What a l
 # LIFX Scenes
 Scenes are a LIFX Cloud feature. Those flow cards can be used only after configuring your cloud access token in the App Settings.
 # Device UI
+TODO:
 # Flow Cards
+## Trigger Cards
+### All Lights
+* Turned On
+* Turned Off
+* Dim Level Changed
+* Light went offline
+* Light came online
+* Ambient Light Level Changed
+### Generic
+_These cards provide the device name (as labeled in Homey) as tag for the flow's context._ 
+* A light went offline
+* A light came back online
+## Condition Cards
+### All Lights
+* Is On|Off
 ## Action Cards
 _All action cards support optional custom duration for setting the transition time where technically possible._
 ### All Lights
