@@ -9,6 +9,12 @@ Scenes are a LIFX Cloud feature. Those flow cards can be used only after configu
 * Color Selection (if supported by the device)
 ## Device Settings
 _The device settings are just showing details about the device. There is nothing to configure there._
+
+Power consumption values are provided by the app automatically. If you have a light which is missing those values please raise an issue and include the Product Name and Version shown in the _Devices Overview_ of the _App Settings_ menu.
+
+**Example:** LIFX Tile 1-55-768
+
+_Note: If you set the energy settings manually the app will not update them automatically._
 ## App Settings
 * Polling Interval: For light status requests. _**Only change this if really necessary.**_
 * Developer Token: This is required for LIFX Cloud Access.
