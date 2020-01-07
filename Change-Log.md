@@ -1,4 +1,3 @@
-# LIFX (LAN) Change Log
 ## v0.8.1
 * Fixed: Reduced memory footprint by removing deprecated network queries
 * Fixed: Homey firmware required is now >=3.0.0
