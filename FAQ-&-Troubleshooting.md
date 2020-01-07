@@ -22,6 +22,16 @@
  </tr>
 </table>
 
+## Problem: I renamed a light in Homey but in LIFX the name got cut short.
+<table>
+ <tr>
+  <td align="right">Reason:</td><td>The name of the lights is stored within the physical device and it may be 32 characters long only.</td>
+ </tr>
+ <tr>
+  <td align="right">Solution:</td><td>Use a shorter name please.</td>
+ </tr>
+</table>
+
 ## Problem: No lights showing up for pairing.
 <table>
  <tr>
