@@ -12,5 +12,5 @@
 * LIFX Tile: Per Tile Control
 * LIFX Tile: Custom Pixel Effects
 * LIFX Tile: Hardware effects control without requiring cloud access
-* Zone State Memory to take a state snapshot to be restored later on
+* Zone State Memory to take a state snapshot to be restored later on (might actually become a separate Homey app)
 
