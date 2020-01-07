@@ -1,5 +1,4 @@
-# Homey LIFX LAN Driver App
-## Project Status
+# Project Status
 <table>
 <tr><td align="right">Homey AppStore Live Version:</td><td>v0.7.0</td></tr>
 <tr><td align="right">GitHub Version:</td><td>v0.7.0</td></tr>
@@ -8,11 +7,11 @@
 
 **[Change History](https://github.com/Shakesbeard/com.sdn.lifx-lan2/wiki/Change-Log)**
 
-## Known Issues
+# Known Issues
 * There seems to be a minmal memory leak if other LAN protocol based clients are on the network (like the offical LIFX apps). This still needs to be investigated. Until this is fixed you might need to restart the app now and then, should it get hung up.
-## Planned for future releases
+# Planned for future releases
 * Predefined power consumption values for more than Original 1000
-## Ideas for a future releases
+# Ideas for a future releases
 * LIFX Tile: Per Tile Control
 * LIFX Tile: Custom Pixel Effects
 * LIFX Tile: Hardware effects control without requiring cloud access
