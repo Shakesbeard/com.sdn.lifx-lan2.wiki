@@ -1,4 +1,3 @@
-# Project Status
 <table>
 <tr><td align="right">Homey AppStore Live Version:</td><td>v0.7.0</td></tr>
 <tr><td align="right">GitHub Version:</td><td>v0.7.0</td></tr>
