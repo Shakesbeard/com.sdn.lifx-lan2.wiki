@@ -5,6 +5,13 @@
  </tr>
 </table>
 
+## Question: When I rename a light in Homey it is renamed in the LIFX app as well but when I rename it in the LIFX app Homey still shows the old name?
+<table>
+ <tr>
+  <td align="right">Answer:</td><td>This is by design. Currently Homey does not support renaming devices from the app code. I will support updating light names in a future release, if I find a solution or workaround for this.</td>
+ </tr>
+</table>
+
 ## Problem: "Set Random Color" action card does not seem to set a color.
 <table>
  <tr>
