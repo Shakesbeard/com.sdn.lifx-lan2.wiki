@@ -27,3 +27,14 @@ For the sake of integrity all depended node modules are checked in to this respo
 _**However, I highly suggest you install the officially released version from the Homey App Store: [LIFX (LAN)](https://homey.app/a/com.sdn.lifx-lan2)**_
 
 This app uses an active fork of the lifx lan client library, which can be found [here](https://github.com/node-lifx/lifx-lan-client).
+
+# Special Thanks
+* Remco M (aka caseda)
+* Robert Kelb
+* petterHomey
+* Bas van den Bosch (for sharing the old lan driver, which inspired me to build this)
+* Emile Nijssen (aka WeeJeWel)
+* Ramón Baas
+* And of course all the nice guys at [LIFX LAN Client](https://github.com/node-lifx/lifx-lan-client/) for the underlying controller library
+
+_This all would not have been possible without you guys!_
