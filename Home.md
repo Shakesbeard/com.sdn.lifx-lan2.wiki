@@ -1,6 +1,6 @@
 # Homey LIFX (LAN) Driver App
 ## About
-I started this reimplementation of the LAN protocol driver for Homey, because I needed the responsiveness for various integration tasks. For those usecases the cloud api simply was too slow and/or unreliable due to connectivity issue. Of course I do not want to be left in the dark should the internet access go down.
+I started this reimplementation of the LAN protocol driver for Homey, because I needed the responsiveness for various integration tasks. For those usecases the cloud api simply was too slow and/or unreliable due to connectivity issue. Of course I do not want to be left in the dark should the internet access go down either.
 
 Get the lastest released stable directly from the App Store: **[LIFX (LAN)](https://homey.app/a/com.sdn.lifx-lan2)**
 
