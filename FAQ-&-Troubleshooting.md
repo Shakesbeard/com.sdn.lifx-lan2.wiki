@@ -1,3 +1,10 @@
+## Question: Why do you require the homey:manager:api permission?
+<table>
+ <tr>
+  <td align="right">Answer:</td><td>This permission is required to access the WebAPI, which currently is the only way to access information about the zones (rooms) you have configured in Homey. The zones data is used to provide action flow cards for controlling all lights in a zone (and their subzones) instead of addressing the devices individually.</td>
+ </tr>
+</table>
+
 ## Problem: "Set Random Color" action card does not seem to set a color.
 <table>
  <tr>
