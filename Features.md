@@ -59,7 +59,7 @@ _All action cards support optional custom duration for setting the transition ti
 ### Multizone Device Specific
 _Currently there are two kinds of multizone devices available: LIFX Beam, LIFX Z_
 * Simple Set Multizone (6 Zones)
-* Set Multizone (TODO: Syntax for zone code)
+* Set Multizone: See [here](https://github.com/Shakesbeard/com.sdn.lifx-lan2/wiki/Action-Card:-Set-Multizone) for details on how this action works.
 * Play Multizone Effect: Move
 * Stop Multizone Any Effect
 ### Chain Device Specific
