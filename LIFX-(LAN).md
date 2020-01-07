@@ -6,6 +6,8 @@
 <tr><td align="right">Currently in Internal Testing:</td><td>v0.8.1</td></tr>
 </table>
 
+**[Change History](https://github.com/Shakesbeard/com.sdn.lifx-lan2/wiki/Change-Log)**
+
 ## Known Issues
 * There seems to be a minmal memory leak if other LAN protocol based clients are on the network (like the offical LIFX apps). This still needs to be investigated. Until this is fixed you might need to restart the app now and then, should it get hung up.
 ## Planned for future releases
