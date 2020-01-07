@@ -1,1 +1,58 @@
-TODO
+# LIFX Features
+The app does not make a difference between device types during pairing. What a light device is capable of or not is detected after pairing. Flow cards for individual devices are shown only if the device supports that particular feature.
+# LIFX Scenes
+Scenes are a LIFX Cloud feature. Those flow cards can be used only after configuring your cloud access token in the App Settings.
+# Device UI
+# Flow Cards
+## Action Cards
+_All action cards support optional custom duration for setting the transition time where technically possible._
+### All Lights
+* Turn On
+* Turn Off
+* Toggle On/Off
+* Set Dim Level
+* Set Relative Dim Level
+* Set Light Temperature
+### Lights with Color Support
+* Set Saturation
+* Set Color (by hue)
+* Set Color (color selector)
+* Set Color (by rgb hex)
+* Set Random Color
+* Play Effect: Glow
+* Play Effect: Saw
+* Play Effect: Pulse
+### Lights with Infrared Support
+* Set Infrared Level
+### Multizone Device Specific
+_Currently there are two kinds of multizone devices available: LIFX Beam, LIFX Z_
+* Simple Set Multizone (6 Zones)
+* Set Multizone (TODO: Syntax for zone code)
+* Play Multizone Effect: Move
+* Stop Multizone Any Effect
+### Chain Device Specific
+_Currently there are two kinds of chain devies available: LIFX Tile, LIFX Candle_
+
+_Note: Effects for this device type currently require LIFX Cloud access._
+* Play Effect: Flame
+* Play Effect: Morph
+* Stop Any Endless Effect
+### LIFX Scene Cards
+* Activate a Scene
+* Set color of lights in a scene
+* Set brightness of lights in a scene
+* Turn on lights in a scene
+* Turn off lights in a scene
+### Homey Zone Cards
+_The zone cards not just control the selected zone but all subzones as well. So if you selected the zone '2nd Floor' all rooms/zones defined under that zone will be affected as well._
+* Turn lights in zone on
+* Turn lights in zone off
+* Set the color in a zone
+* Set color in zone using rgb hex code
+* Set dim level in zone
+* Set relative dim level in zone
+* Set light temperature in zone
+* Play Effect in Zone: Glow
+* Play Effect in Zone: Saw
+* Play Effect in Zone: Pulse
+
