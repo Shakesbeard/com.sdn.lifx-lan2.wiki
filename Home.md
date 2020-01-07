@@ -4,6 +4,9 @@ I started this reimplementation of the LAN protocol driver for Homey, because I 
 
 Get the lastest released stable directly from the App Store: **[LIFX (LAN)](https://homey.app/a/com.sdn.lifx-lan2)**
 
+## App Support
+If you got a GitHub account you can file an issue [here](https://github.com/Shakesbeard/com.sdn.lifx-lan2/issues). Otherwise you can drop an Email to [Support](mailto:support@strange-domain.net?subject=com.sdn.lifx-lan2%20Support%20Request).
+
 ## Supported Languages
 If you want to help me add a translation for your native language please get in touch or send me a pull request.
 * German
