@@ -1,1 +1,1 @@
-Welcome to the com.sdn.lifx-lan2 wiki!
+# Homey LIFX (LAN) Driver App
