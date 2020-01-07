@@ -4,6 +4,12 @@ I started this reimplementation of the LAN protocol driver for Homey, because I 
 
 Get the lastest released stable directly from the App Store: **[LIFX (LAN)](https://homey.app/a/com.sdn.lifx-lan2)**
 
+## Contributing
+I am open to any feedback, suggestions and the likes. Also I am fully aware that the code still has a lot of potential for improvement. However, if you want to contribute to this app please mind the following:
+* Feel free to fork, modify and send me pull requests. But this is not my main repository, so rebasing might be required.
+* If you have found a problem or have a suggestion, please file an issue.
+* You are happy and full of joy? Buy me a beer or write a nice review on the App Store 😄 
+
 ## Test Environment
 My home is my test environment, which currently sports 16 actively used LIFX devices, consisting of Original 1000, LIFX A19, LIFX Beam and LIFX Tile. If you have a larger number of LIFX devices please [contact me](mailto:support@strange-domain.net?subject=com.sdn.lifx-lan2%20Test%20Environment), I would be interrested in some metrics of bigger installations.
 
@@ -12,9 +18,9 @@ _All these examples are possible without using LIFX Scenes, LIFX Cloud or any ad
 * **Auto Light:** Multisensors track the room activity and light level. All lights are controlled based on that.
 * **Media Center:** Control dim level of active lights based on the playback status.
 * **Night Light:** Depending on the info if everyone is asleep the lights are reconfigured to a low dim level and reset when someone is recognized as awake.
-* **Artificial Sunrise:** Wake up smoothly and naturally even at darkest times :D
+* **Artificial Sunrise:** Wake up smoothly and naturally even at darkest times 🌚 
 
-_With Homey, the possibilities are basically endless :D_
+_With Homey, the possibilities are basically endless_ 😄
 
 ## Dependencies
 For the sake of integrity all depended node modules are checked in to this respository. So you can basically just download the code and install it directly using Homey CLI if you want to be crafty.
