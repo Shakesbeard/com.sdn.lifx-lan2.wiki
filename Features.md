@@ -3,7 +3,17 @@ The app does not make a difference between device types during pairing. What a l
 # LIFX Scenes
 Scenes are a LIFX Cloud feature. Those flow cards can be used only after configuring your cloud access token in the App Settings.
 # Device UI
-TODO:
+## Primary UI
+* On/Off Quick Action
+* Dim Level and Infrared Level (if supported by the device)
+* Color Selection (if supported by the device)
+## Device Settings
+_The device settings are just showing details about the device. There is nothing to configure there._
+## App Settings
+* Polling Interval: For light status requests. _**Only change this if really necessary.**_
+* Developer Token: This is required for LIFX Cloud Access.
+* Default light transition duration: Defines the default transition time if no duration is given in by flow cards. This also is the transition time when using the Homey App's device UI.
+* List of all devices: Lists all paired devices including networking details.
 # Flow Cards
 ## Trigger Cards
 ### All Lights
