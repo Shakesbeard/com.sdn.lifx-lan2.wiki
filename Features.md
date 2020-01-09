@@ -80,6 +80,7 @@ _The zone cards not just control the selected zone but all subzones as well. So 
 * Turn lights in zone on
 * Turn lights in zone off
 * Set the color in a zone
+* Set a random color in a zone
 * Set color in zone using rgb hex code
 * Set dim level in zone
 * Set relative dim level in zone
