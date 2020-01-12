@@ -7,7 +7,7 @@
 # Known Issues
 * There seems to be a minmal memory leak if other LAN protocol based clients are on the network (like the offical LIFX apps). This still needs to be investigated. Until this is fixed you might need to restart the app now and then, should it get hung up.
 # Planned for future releases
-* In Progress: Predefined power consumption values for more than Original 1000
+* In Progress: Predefined power consumption values for more than Original 1000. Working on this with LIFX at the moment.
 # Ideas for a future releases
 * LIFX Tile: Per Tile Control
 * LIFX Tile: Custom Pixel Effects
