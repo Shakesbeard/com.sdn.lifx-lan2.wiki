@@ -1,3 +1,15 @@
+## Your question/problem is not listed below? 
+In case the app crashes please follow these steps:
+* Submit a diagnostics report for the app before restarting the app.
+* Go into the app settings and enable the details and error logging. (It is disabled by default)
+* After the app crashed again submit a diagnostics report for the app. 
+
+_NOTE: Please add your email contact in the crash report if you want me to get back to you about it. At the moment, crash reports are submitted anonymously._
+
+For general questions please use the support email given on the app's app store page.
+
+***
+
 ## Question: Why do you require the homey:manager:api permission?
 <table>
  <tr>
