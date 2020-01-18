@@ -43,7 +43,7 @@ This app uses an active fork of the lifx lan client library, which can be found 
 * Bas van den Bosch (for sharing the old lan driver, which inspired me to build this)
 * Emile Nijssen (aka WeeJeWel)
 * Ramón Baas
-* Matthew Redding (LIFX for the great help with hardware details)
+* Matt Redding (LIFX Hardware Engineer)
 * And of course all the nice guys at [LIFX LAN Client](https://github.com/node-lifx/lifx-lan-client/) for the underlying controller library
 
 _This all would not have been possible without you guys!_
