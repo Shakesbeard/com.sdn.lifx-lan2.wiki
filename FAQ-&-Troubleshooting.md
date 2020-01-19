@@ -24,6 +24,16 @@ For general questions please use the support email given on the app's app store 
  </tr>
 </table>
 
+## Problem: On Pairing my lights show the wrong names or no name.
+<table>
+ <tr>
+  <td align="right">Reason:</td><td>The discovery process currently does not refresh the lights' names. The happens when you add new lights from scratch.</td>
+ </tr>
+ <tr>
+  <td align="right">Solution:</td><td>Restart the LIFX LAN app to force it to aquire the names for devices to pair anew.</td>
+ </tr>
+</table>
+
 ## Problem: "Set Random Color" action card does not seem to set a color.
 <table>
  <tr>
