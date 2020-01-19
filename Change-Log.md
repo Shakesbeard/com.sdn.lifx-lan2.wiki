@@ -1,3 +1,5 @@
+## v0.9.1
+* Fixed: Wrong or no name during device pairing
 ## v0.9.0
 * Added: App settings now shows a product version code for all devices
 * Added: Zone Card for setting random colors
