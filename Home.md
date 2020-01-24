@@ -4,7 +4,7 @@ I started this reimplementation of the LAN protocol driver for Homey, because I 
 
 Get the lastest released stable directly from the App Store: **[LIFX (LAN)](https://homey.app/a/com.sdn.lifx-lan2)**
 
-Zone Memory is out. Instead of implementing this for LIFX only I published this as a separate app. It will memorize the state of ALL your lights, regardless of brand and set of capabilities. You can get it here: [Zone Memory](https://homey.app/de-de/app/com.sdn.zone-memory/Zone-Memory/)
+Zone Memory is out. Instead of implementing this for LIFX only I published this as a separate app. It will memorize the state of ALL your lights, regardless of brand and set of capabilities. You can get it here: [Zone Memory](https://homey.app/a/com.sdn.zone-memory)
 
 ## App Support
 If you got a GitHub account you can file an issue [here](https://github.com/Shakesbeard/com.sdn.lifx-lan2/issues). Otherwise you can drop an Email to [Support](mailto:support@strange-domain.net?subject=com.sdn.lifx-lan2%20Support%20Request). For general troubleshooting, questions or instructions for crash reports please see [FAQ & Troubleshooting](https://github.com/Shakesbeard/com.sdn.lifx-lan2/wiki/FAQ-&-Troubleshooting).
