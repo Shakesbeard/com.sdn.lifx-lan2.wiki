@@ -92,6 +92,5 @@ _The zone cards not just control the selected zone but all subzones as well. So 
 # Limitations
 * Firmware effects for LIFX Tile & LIFX Candle can only be controlled through cloud access
 * LIFX Tiles cannot be controlled individually. Only all tiles of one controller can be controlled together.
-* Power consumption for Tile and multizone devices (BEAM, Strip,..) are vague as calculating it by every lit led would cost too much network traffic.
 * Ambient light flux is showing for all devices, but I don't know if all devices support that. This feature might be removed if found not useful.
 * No fixed listed IPs for lights supported. Discovery broadcast packages must be allowed to find the devices.
