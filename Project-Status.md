@@ -11,5 +11,5 @@
 * LIFX Tile: Custom Pixel Effects
 * LIFX Tile: Hardware effects control without requiring cloud access
 * Precalculated power consumption values for LIFX Z, Z2, BEAM and TILE
-* Zone State Memory to take a state snapshot to be restored later on (This is now a separate app which you can get here: [Zone Memory](https://homey.app/de-de/app/com.sdn.zone-memory/Zone-Memory/))
+* Zone State Memory to take a state snapshot to be restored later on (This is now a separate app which you can get here: [Zone Memory](https://homey.app/a/com.sdn.zone-memory))
 
