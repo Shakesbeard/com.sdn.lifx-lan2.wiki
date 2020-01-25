@@ -1,3 +1,5 @@
+## v0.9.2
+* Changed: Simplified app store info and replaced GitHub Links with Athom Community topic link
 ## v0.9.1
 * Fixed: Wrong or no name during device pairing
 ## v0.9.0
