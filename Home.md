@@ -7,7 +7,7 @@ Get the lastest released stable directly from the App Store: **[LIFX (LAN)](http
 Zone Memory is out. Instead of implementing this for LIFX only I published this as a separate app. It will memorize the state of ALL your lights, regardless of brand and set of capabilities. You can get it here: [Zone Memory](https://homey.app/a/com.sdn.zone-memory)
 
 ## App Support
-If you got a GitHub account you can file an issue [here](https://github.com/Shakesbeard/com.sdn.lifx-lan2/issues). Otherwise you can drop an Email to [Support](mailto:support@strange-domain.net?subject=com.sdn.lifx-lan2%20Support%20Request). For general troubleshooting, questions or instructions for crash reports please see [FAQ & Troubleshooting](https://github.com/Shakesbeard/com.sdn.lifx-lan2/wiki/FAQ-&-Troubleshooting).
+If you got a GitHub account you can file an issue [here](https://github.com/Shakesbeard/com.sdn.lifx-lan2/issues). Otherwise you can drop an Email to [Support](mailto:support@strange-domain.net?subject=com.sdn.lifx-lan2%20Support%20Request). For general troubleshooting, questions or instructions for crash reports please see [FAQ & Troubleshooting](https://community.athom.com/t/lifx-lan/24970/2).
 
 ## Supported Languages
 If you want to help me add a translation for your native language please get in touch or send me a pull request.
