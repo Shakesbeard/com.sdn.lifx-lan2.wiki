@@ -1,7 +1,7 @@
 <table>
-<tr><td align="right">Homey AppStore Live Version:</td><td>v0.7.0</td></tr>
+<tr><td align="right">Homey AppStore Live Version:</td><td>v0.9.3</td></tr>
 <tr><td align="right">GitHub Version:</td><td>v0.7.0</td></tr>
-<tr><td align="right">Currently in Internal Testing:</td><td>v0.9.2 (awaits certification)</td></tr>
+<tr><td align="right">Currently in Internal Testing:</td><td>v0.9.4 (awaits certification)</td></tr>
 </table>
 
 # Known Issues
