@@ -1,8 +1,10 @@
 <table>
-<tr><td align="right">Homey AppStore Live Version:</td><td>v0.9.3</td></tr>
+<tr><td align="right">Homey AppStore Live Version:</td><td>v0.9.4</td></tr>
 <tr><td align="right">GitHub Version:</td><td>v0.7.0</td></tr>
-<tr><td align="right">Currently in Internal Testing:</td><td>v0.9.4 (awaits certification)</td></tr>
+<tr><td align="right">Currently in Internal Testing:</td><td>v0.9.4</td></tr>
 </table>
+
+I cannot update GitHub at the moment because I need to clarify some IP stuff first. Sorry about that.
 
 # Known Issues
 * Other LIFX apps which utilize the LAN protocol can cause higher memory usage of this app.
