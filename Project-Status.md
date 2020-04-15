@@ -1,5 +1,5 @@
 <table>
-<tr><td align="right">Homey AppStore Live Version:</td><td>v0.10.5</td></tr>
+<tr><td align="right">Homey AppStore Live Version:</td><td>v0.11.1</td></tr>
 <tr><td align="right">GitHub Version:</td><td>v0.7.0</td></tr>
 <tr><td align="right">Currently in Internal Testing:</td><td>-</td></tr>
 </table>
